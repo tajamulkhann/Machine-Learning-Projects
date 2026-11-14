@@ -7,7 +7,7 @@ A practical portfolio of supervised and unsupervised machine-learning projects w
 | Supervised Learning | 50 | [Browse projects](Supervised%20Learning%20Projects/) |
 | Unsupervised Learning | 30 | [Browse projects](Unsupervised%20Learning%20Projects/) |
 
-<img width="1280" height="720" alt="Machine learning projects" src="https://github.com/user-attachments/assets/12905a9b-ac44-4115-8faa-473a666c9651" />
+<img width="1280" height="720" alt="Default" src="https://github.com/user-attachments/assets/9dc950b9-ef43-4ef2-9da0-cdf61507e266" />
 
 ## Let's Connect <img src="https://github.com/JayantGoel001/JayantGoel001/blob/master/GIF/Handshake.gif" height="30px" style="max-width:100%;">
 
